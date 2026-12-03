@@ -54,11 +54,13 @@
 
 ---
 
-### 💬 Random Dev Quote
+### 🎯 Current Learning Roadmap
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
+- 🐍 **Python:** Scripting, Automation & Backend APIs
+- 🌐 **Networking & Linux:** TCP/IP, CLI, Permissions & System Fundamentals
+- 🔐 **Cybersecurity:** Ethical Hacking Basics, OWASP Top 10 & Secure Coding
+
+> *"Security is a process, not a product."* — Bruce Schneier
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
