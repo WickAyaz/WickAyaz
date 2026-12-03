@@ -35,22 +35,7 @@
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=WickAyaz&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
-
-### 📊 GitHub Stats & Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=WickAyaz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="WickAyaz's GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WickAyaz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="175" />
-</p>
+### 📊 GitHub Activity & Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=WickAyaz&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
